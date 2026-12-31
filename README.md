@@ -2,9 +2,7 @@
 
 ### Comprendre • Écrire • Exécuter • Progresser
 
-> **On ne devient pas compétent en SQL simplement en lisant du code. C'est en écrivant ses propres requêtes, en les exécutant et en comprenant ses erreurs que l'on apprend véritablement.**
-
----
+> On ne devient pas compétent en SQL simplement en lisant du code. C'est en écrivant ses propres requêtes, en les exécutant et en comprenant ses erreurs que l'on apprend véritablement.
 
 ## Bonjour, je suis Alain 👋
 
@@ -12,40 +10,94 @@ Passionné d'informatique depuis de nombreuses années, j'ai consacré plus de 3
 
 Aujourd'hui à la retraite, je continue à explorer les technologies par curiosité, par intérêt personnel et surtout pour le plaisir d'apprendre.
 
-C'est dans cet esprit que j'ai entrepris un nouveau projet consacré à SQL Server et au langage T-SQL.
+C'est dans cet esprit que j'ai entrepris ce projet consacré à Microsoft SQL Server et au langage T-SQL.
 
 ## Mon projet : Apprendre SQL par la pratique
 
-**SQL-Projet** est un projet personnel d'apprentissage progressif de Microsoft SQL Server et du langage T-SQL.
+**SQL-Projet** est un projet personnel d'apprentissage progressif de SQL Server et de T-SQL, du niveau débutant vers un niveau intermédiaire.
 
-Mon objectif est de construire un manuel pratique, structuré et accessible, qui accompagne le lecteur des notions fondamentales vers des concepts plus avancés.
+Mon objectif est de construire un manuel pratique, structuré et accessible, qui permet de comprendre les notions SQL et surtout de les mettre en application à l'aide d'exercices concrets.
 
-Mais ce projet repose avant tout sur une conviction : **la compréhension vient de la pratique.**
+Ce projet repose sur une conviction : **la compréhension vient de la pratique.**
 
-Lire des explications est utile. Observer des exemples est nécessaire. Mais cela ne remplace jamais le travail qui consiste à réfléchir à un problème, à écrire sa propre requête, à l'exécuter et à analyser son résultat.
+Lire des explications est utile. Observer des exemples est nécessaire. Mais rien ne remplace le travail qui consiste à réfléchir à un problème, à écrire une requête, à l'exécuter et à analyser son résultat.
+
+## Guide de démarrage : comment utiliser le manuel
+
+Le projet est conçu pour être utilisé simplement, sans avoir à télécharger l'ensemble du dépôt GitHub.
+
+**Le parcours :** Télécharger le manuel Word → Choisir une section → Ouvrir son lien GitHub → Consulter et copier le script → Exécuter dans SSMS → Observer et recommencer.
+
+### Étape 1 : Télécharger le manuel principal
+
+1. Dans le dépôt GitHub, ouvrir le dossier `document_maitre`.
+2. Cliquer sur le fichier `document_maitre.doc`.
+3. Cliquer sur le bouton **Download** pour télécharger le document.
+4. Enregistrer le fichier sur son ordinateur.
+5. Ouvrir le document avec Microsoft Word.
+
+**Chemin du fichier :** `document_maitre/document_maitre.doc`
+
+Il n'est pas nécessaire de télécharger une archive ZIP ni de cloner le dépôt.
+
+### Étape 2 : Comprendre la structure du manuel
+
+Le document Word constitue le fil conducteur de l'apprentissage.
+
+Il est organisé en sections consacrées aux différentes notions SQL et T-SQL. Chaque section présente les explications et donne accès, au moyen de liens GitHub, aux documents contenant les exemples et les scripts associés.
+
+Le lecteur peut avancer progressivement et revenir sur une section autant de fois qu'il le souhaite.
+
+### Étape 3 : Accéder aux exercices pratiques
+
+Prenons l'exemple de la clause `WHERE`, utilisée avec `SELECT`.
+
+1. Ouvrir `document_maitre.doc` dans Microsoft Word.
+2. Repérer la section consacrée à `SELECT` et `WHERE`.
+3. Cliquer sur le lien GitHub indiqué dans cette section. Dans Word, il peut être nécessaire de maintenir **Ctrl** en cliquant sur le lien.
+4. Le navigateur ouvre la page GitHub du document d'exercices correspondant, par exemple `select_where`.
+5. Consulter les explications et repérer le script T-SQL à pratiquer.
+6. Copier le script SQL depuis GitHub.
+7. Ouvrir SQL Server Management Studio (SSMS) et se connecter à une instance SQL Server.
+8. Ouvrir une nouvelle fenêtre de requête et sélectionner la base de données prévue pour l'exercice.
+9. Coller le script, puis cliquer sur **Execute** ou appuyer sur **F5**.
+10. Examiner les résultats et les comparer aux explications de l'exercice.
+
+**Important :** les scripts doivent être exécutés dans un environnement de pratique approprié. Lire les instructions du script avant de l'exécuter, particulièrement s'il crée, modifie ou supprime des données.
+
+### Étape 4 : Pratiquer et progresser
+
+Pour chaque exercice :
+
+1. Essayer de résoudre le problème par soi-même.
+2. Exécuter sa requête et observer les résultats.
+3. Comparer sa solution avec l'exemple proposé.
+4. Modifier une condition, une valeur ou une partie de la requête.
+5. Exécuter de nouveau le code et analyser les différences.
+6. Recommencer jusqu'à bien comprendre la notion étudiée.
+
+**Le but n'est pas seulement d'obtenir le bon résultat, mais de comprendre pourquoi la requête fonctionne.**
 
 ## Ma philosophie : apprendre en faisant
 
-Je suis convaincu que la seule façon de développer une véritable maîtrise du SQL est de le pratiquer régulièrement.
+Je suis convaincu que la meilleure façon de développer une véritable maîtrise du SQL est de le pratiquer régulièrement.
 
 On peut lire des dizaines de pages sur les jointures, les regroupements ou les sous-requêtes. Pourtant, tant qu'on n'a pas essayé de les construire soi-même, il est difficile de savoir si on les comprend réellement.
 
-L'apprentissage passe donc par plusieurs étapes :
+Ma méthode repose sur six principes :
 
-1. **Comprendre** le problème exprimé en langage courant.
-2. **Réfléchir** à la manière de le résoudre avec SQL.
-3. **Écrire** soi-même la requête.
-4. **Exécuter** le code dans SQL Server Management Studio (SSMS).
-5. **Observer et analyser** les résultats obtenus.
-6. **Corriger et recommencer** lorsque le résultat n'est pas celui attendu.
+1. Comprendre le problème exprimé en langage courant.
+2. Réfléchir à la manière de le résoudre avec SQL.
+3. Écrire soi-même la requête.
+4. Exécuter le code dans SQL Server Management Studio.
+5. Observer et expliquer les résultats obtenus.
+6. Corriger et recommencer lorsque le résultat n'est pas celui attendu.
 
 Une erreur n'est pas un échec. C'est une occasion de comprendre quelque chose qui nous échappait.
 
-**Le but n'est pas de copier des requêtes qui fonctionnent, mais de devenir capable de les construire et de les expliquer soi-même.**
-
 ## Une méthode progressive et concrète
 
-Le manuel est organisé autour d'exercices pratiques, du niveau débutant vers un niveau intermédiaire.
+Le manuel propose des exercices allant des notions fondamentales vers des concepts plus avancés.
 
 Chaque exercice peut comprendre :
 
@@ -62,8 +114,8 @@ L'objectif est d'encourager le lecteur à essayer d'abord par lui-même, puis à
 
 Le projet couvre progressivement plusieurs notions de SQL Server et de T-SQL :
 
-- Les requêtes SELECT, les filtres et les tris.
-- Les fonctions d'agrégation et GROUP BY.
+- Les requêtes `SELECT`, les filtres et les tris.
+- Les fonctions d'agrégation et `GROUP BY`.
 - Les jointures entre plusieurs tables.
 - Les sous-requêtes.
 - Les fonctions de fenêtrage.
@@ -74,15 +126,15 @@ Chaque notion est abordée avec la même intention : passer de la théorie à de
 
 ## Organisation du projet
 
-Le projet repose sur deux éléments complémentaires :
+Le projet repose sur deux éléments complémentaires.
 
-**1. Un manuel principal au format Word**
+### 1. Le manuel principal au format Word
 
-Il constitue le fil conducteur de l'apprentissage. Il regroupe les explications, les exercices et les conclusions dans une structure progressive.
+Situé dans le dossier `document_maitre`, le fichier `document_maitre.doc` constitue le point de départ de l'apprentissage. Il présente les sections et les explications et contient les liens permettant d'accéder aux exercices.
 
-**2. Un dépôt GitHub contenant les scripts SQL**
+### 2. Les documents et scripts hébergés sur GitHub
 
-Il permet de conserver et d'organiser les requêtes T-SQL. Le manuel Word contient des liens vers ces scripts, qui peuvent être consultés et copiés dans SQL Server Management Studio pour être exécutés.
+Les documents d'exercices et les scripts T-SQL sont organisés dans le dépôt GitHub. Les liens intégrés au manuel permettent de les consulter directement dans le navigateur et de copier le code pour l'exécuter dans SSMS.
 
 Cette organisation permet de faire évoluer le manuel et les exercices tout en conservant une bibliothèque de scripts accessible.
 
@@ -96,66 +148,8 @@ Je crois profondément que les connaissances ne deviennent vraiment utiles que l
 
 ---
 
-### APPRENDRE SQL PAR LA PRATIQUE
+# APPRENDRE SQL PAR LA PRATIQUE
 
-**Comprendre • Écrire • Exécuter • Progresser**
+### Comprendre • Écrire • Exécuter • Progresser
 
-*Parce qu'en programmation, c'est en pratiquant qu'on apprend.*
-
-
-## Guide d'utilisation du manuel SQL
-
-### 1. Télécharger le manuel principal
-
-1. Ouvrir le dossier `document_maitre` sur GitHub.
-2. Cliquer sur le fichier `document_maitre.doc`.
-3. Cliquer sur le bouton **Download** pour télécharger le document.
-4. Enregistrer le document sur votre ordinateur.
-5. Ouvrir le document avec Microsoft Word.
-
-**Chemin du fichier :** `document_maitre/document_maitre.doc`
-
-Il n'est pas nécessaire de télécharger l'ensemble du dépôt GitHub ni de créer un fichier ZIP.
-
-### 2. Comprendre la structure du manuel
-
-Le manuel Word constitue le point de départ de l'apprentissage.
-
-Il est organisé en sections consacrées aux différentes notions de SQL et T-SQL.
-
-Chaque section permet de :
-- Découvrir une notion SQL.
-- Lire les explications correspondantes.
-- Accéder aux exemples et exercices pratiques au moyen des liens GitHub intégrés au document.
-
-### 3. Accéder aux exercices pratiques
-
-Prenons l'exemple de la clause `SELECT WHERE`.
-
-1. Ouvrir le manuel Word `document_maitre.doc`.
-2. Repérer la section consacrée à la clause `SELECT WHERE`.
-3. Cliquer sur le lien GitHub associé à cette section.
-4. Le navigateur ouvre le document d'exercices `select_where` sur GitHub.
-5. Lire les explications et repérer le script SQL à pratiquer.
-6. Copier le script SQL.
-7. Ouvrir SQL Server Management Studio (SSMS).
-8. Coller le script dans une nouvelle fenêtre de requête.
-9. Sélectionner la base de données appropriée, puis exécuter le script.
-10. Examiner les résultats obtenus.
-
-### 4. Apprendre par la pratique
-
-Pour chaque exercice, il est recommandé de :
-
-1. Exécuter le script original.
-2. Observer les résultats.
-3. Modifier une condition ou une valeur.
-4. Exécuter de nouveau la requête.
-5. Comparer les résultats pour comprendre les différences.
-6. Recommencer jusqu'à bien maîtriser la notion étudiée.
-
-**L'objectif est d'apprendre SQL par la pratique, et non uniquement par la lecture.**
-
-### 5. Résumé du parcours
-
-**Télécharger le manuel Word → Choisir une section → Cliquer sur le lien GitHub → Consulter le document d'exercices → Copier le script → Exécuter dans SSMS → Observer et recommencer.**
+**Parce qu'en programmation, c'est en pratiquant qu'on apprend.**
