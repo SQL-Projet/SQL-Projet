@@ -101,3 +101,61 @@ Je crois profondément que les connaissances ne deviennent vraiment utiles que l
 **Comprendre • Écrire • Exécuter • Progresser**
 
 *Parce qu'en programmation, c'est en pratiquant qu'on apprend.*
+
+
+## Guide d'utilisation du manuel SQL
+
+### 1. Télécharger le manuel principal
+
+1. Ouvrir le dossier `document_maitre` sur GitHub.
+2. Cliquer sur le fichier `document_maitre.doc`.
+3. Cliquer sur le bouton **Download** pour télécharger le document.
+4. Enregistrer le document sur votre ordinateur.
+5. Ouvrir le document avec Microsoft Word.
+
+**Chemin du fichier :** `document_maitre/document_maitre.doc`
+
+Il n'est pas nécessaire de télécharger l'ensemble du dépôt GitHub ni de créer un fichier ZIP.
+
+### 2. Comprendre la structure du manuel
+
+Le manuel Word constitue le point de départ de l'apprentissage.
+
+Il est organisé en sections consacrées aux différentes notions de SQL et T-SQL.
+
+Chaque section permet de :
+- Découvrir une notion SQL.
+- Lire les explications correspondantes.
+- Accéder aux exemples et exercices pratiques au moyen des liens GitHub intégrés au document.
+
+### 3. Accéder aux exercices pratiques
+
+Prenons l'exemple de la clause `SELECT WHERE`.
+
+1. Ouvrir le manuel Word `document_maitre.doc`.
+2. Repérer la section consacrée à la clause `SELECT WHERE`.
+3. Cliquer sur le lien GitHub associé à cette section.
+4. Le navigateur ouvre le document d'exercices `select_where` sur GitHub.
+5. Lire les explications et repérer le script SQL à pratiquer.
+6. Copier le script SQL.
+7. Ouvrir SQL Server Management Studio (SSMS).
+8. Coller le script dans une nouvelle fenêtre de requête.
+9. Sélectionner la base de données appropriée, puis exécuter le script.
+10. Examiner les résultats obtenus.
+
+### 4. Apprendre par la pratique
+
+Pour chaque exercice, il est recommandé de :
+
+1. Exécuter le script original.
+2. Observer les résultats.
+3. Modifier une condition ou une valeur.
+4. Exécuter de nouveau la requête.
+5. Comparer les résultats pour comprendre les différences.
+6. Recommencer jusqu'à bien maîtriser la notion étudiée.
+
+**L'objectif est d'apprendre SQL par la pratique, et non uniquement par la lecture.**
+
+### 5. Résumé du parcours
+
+**Télécharger le manuel Word → Choisir une section → Cliquer sur le lien GitHub → Consulter le document d'exercices → Copier le script → Exécuter dans SSMS → Observer et recommencer.**
